@@ -308,7 +308,7 @@ We can teach the browser where to locate the `vue` import by using [Import Maps]
       return {
         message: 'Hello Vue!'
       }
-    }
+   }
   }).mount('#app')
 </script>
 ```
